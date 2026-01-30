@@ -1,0 +1,2 @@
+key untuk jalanin springboot:
+java -jar target\tsconfigurator-0.0.1-SNAPSHOT.jar

@@ -1,0 +1,5 @@
+com\mycompany\tsconfigurator\AuthController.class
+com\mycompany\tsconfigurator\TsconfiguratorApplication.class
+com\mycompany\tsconfigurator\PingController.class
+com\mycompany\tsconfigurator\User.class
+com\mycompany\tsconfigurator\UserRepository.class
