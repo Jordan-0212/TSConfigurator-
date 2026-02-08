@@ -1,4 +1,4 @@
-# TSConfigurator
+# TSConfigurator (TSC)
 
 TSConfigurator is a Java desktop application used to configure STM32 devices and flash firmware using DFU.
 
